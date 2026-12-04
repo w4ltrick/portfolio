@@ -2,7 +2,7 @@
 export const CONTACT = {
   email: 'w4ltrick@gmail.com',
   github: 'https://github.com/w4ltrick',
-  linkedin: 'https://www.linkedin.com/in/w4ltrick',
+    linkedin: 'https://www.linkedin.com/in/vitor-waltrick-b9194029a/',
   whatsapp: 'https://wa.me/5548998331797',
   whatsappLabel: '(48) 99833-1797'
 }
